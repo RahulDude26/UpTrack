@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "656738279219",
+    "project_id": "authentification-demo-9af9f",
+    "storage_bucket": "authentification-demo-9af9f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:656738279219:android:7e26159940e82d66ab2846",
+        "android_client_info": {
+          "package_name": "com.example.UpTrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCyepyvf1Dfe_IHgSZ7P4lEIwDUv5fRKk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
